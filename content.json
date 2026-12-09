@@ -1,0 +1,163 @@
+{
+  "_comment": "Marathi (mr) values are a draft; have a Marathi speaker check them before launch.",
+  "en": {
+    "pageTitle": "Engagement Ceremony",
+    "cover": {
+      "bride": "Dr. Pragati Prasad Deshmukh",
+      "groom": "Atharva Virag Saraf",
+      "ampersand": "&",
+      "cordially": "Cordially Invites",
+      "date": "22 December 2026",
+      "open": "Open"
+    },
+    "hero": {
+      "label": "ENGAGEMENT CEREMONY",
+      "subtitle": "Sakharpuda",
+      "bride": "Dr. Pragati Prasad Deshmukh",
+      "groom": "Atharva Virag Saraf",
+      "ampersand": "&"
+    },
+    "invitation": {
+      "sentence": "Together with our families, we joyfully invite you to celebrate the engagement of our children."
+    },
+    "families": {
+      "brideLabel": "Bride's Parents",
+      "brideParents": ["Shri. Prasad Deshmukh", "Smt. Kalpana Deshmukh"],
+      "groomLabel": "Groom's Parents",
+      "groomParents": ["Shri. Virag Saraf", "Smt. Manju Saraf"],
+      "grandson": "Grandson of Shri. Suresh Baburao Saraf",
+      "parentSeparator": " & "
+    },
+    "ceremony": {
+      "day": "TUESDAY",
+      "date": "22 December 2026",
+      "dateNumber": "22",
+      "dateMonth": "DECEMBER 2026",
+      "time": "11:00 AM IST",
+      "venueHeading": "Lords Paradise",
+      "venue": "Shahaturwadi, Chhatrapati Sambhajinagar, Maharashtra, India"
+    },
+    "countdown": {
+      "heading": "COUNTDOWN",
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds",
+      "today": "Today is the day!"
+    },
+    "gallery": {
+      "heading": "PHOTO GALLERY",
+      "photoLabel": "Photo {number}",
+      "choosePhotoLabel": "Choose photo"
+    },
+    "calendar": {
+      "heading": "DECEMBER 2026",
+      "weekdays": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+      "digits": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    },
+    "map": {
+      "heading": "VENUE",
+      "directions": "Get directions",
+      "iframeTitle": "Lords Paradise location"
+    },
+    "toggle": {
+      "en": "English",
+      "mr": "Marathi",
+      "label": "Language"
+    },
+    "music": {
+      "on": "Mute music",
+      "off": "Unmute music"
+    },
+    "scrollTop": "Scroll to top",
+    "accessibility": {
+      "cover": "Engagement invitation cover",
+      "families": "Families",
+      "ceremony": "Ceremony details",
+      "countdown": "Countdown",
+      "gallery": "Photo gallery",
+      "choosePhoto": "Choose photo",
+      "calendar": "December 2026 calendar"
+    }
+  },
+  "mr": {
+    "pageTitle": "साखरपुडा सोहळा",
+    "cover": {
+      "bride": "डॉ. प्रगती प्रसाद देशमुख",
+      "groom": "अथर्व विराग सराफ",
+      "ampersand": "&",
+      "cordially": "सस्नेह निमंत्रण",
+      "date": "२२ डिसेंबर २०२६",
+      "open": "उघडा"
+    },
+    "hero": {
+      "label": "साखरपुडा सोहळा",
+      "subtitle": "",
+      "bride": "डॉ. प्रगती प्रसाद देशमुख",
+      "groom": "अथर्व विराग सराफ",
+      "ampersand": "&"
+    },
+    "invitation": {
+      "sentence": "सर्व कुटुंबियांसह, आमच्या मुलांचा साखरपुडा सोहळा साजरा करण्यासाठी आपणास सहर्ष आमंत्रित करीत आहोत."
+    },
+    "families": {
+      "brideLabel": "वधूचे आई-वडील",
+      "brideParents": ["श्री. प्रसाद देशमुख", "सौ. कल्पना देशमुख"],
+      "groomLabel": "वराचे आई-वडील",
+      "groomParents": ["श्री. विराग सराफ", "सौ. मंजू सराफ"],
+      "grandson": "श्री. सुरेश बाबूराव सराफ यांचे नातू",
+      "parentSeparator": " / "
+    },
+    "ceremony": {
+      "day": "मंगळवार",
+      "date": "२२ डिसेंबर २०२६",
+      "dateNumber": "२२",
+      "dateMonth": "डिसेंबर २०२६",
+      "time": "सकाळी ११:०० वाजता",
+      "venueHeading": "स्थळ",
+      "venue": "लॉर्ड्स पॅराडाईज, शहापूरवाडी, छत्रपती संभाजीनगर, महाराष्ट्र, भारत"
+    },
+    "countdown": {
+      "heading": "सोहळ्याची उलटी गणना",
+      "days": "दिवस",
+      "hours": "तास",
+      "minutes": "मिनिटे",
+      "seconds": "सेकंद",
+      "today": "आज तो दिवस आहे!"
+    },
+    "gallery": {
+      "heading": "छायाचित्र दालन",
+      "photoLabel": "छायाचित्र {number}",
+      "choosePhotoLabel": "छायाचित्र निवडा"
+    },
+    "calendar": {
+      "heading": "डिसेंबर २०२६",
+      "weekdays": ["सोम", "मंगळ", "बुध", "गुरु", "शुक्र", "शनि", "रवि"],
+      "digits": ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"]
+    },
+    "map": {
+      "heading": "स्थळ",
+      "directions": "मार्ग पहा",
+      "iframeTitle": "लॉर्ड्स पॅराडाईजचे ठिकाण"
+    },
+    "toggle": {
+      "en": "English",
+      "mr": "मराठी",
+      "label": "भाषा"
+    },
+    "music": {
+      "on": "संगीत बंद करा",
+      "off": "संगीत सुरू करा"
+    },
+    "scrollTop": "वर जा",
+    "accessibility": {
+      "cover": "साखरपुड्याचे आमंत्रण",
+      "families": "कुटुंबीय",
+      "ceremony": "समारंभाची माहिती",
+      "countdown": "उलटी गणना",
+      "gallery": "छायाचित्र दालन",
+      "choosePhoto": "छायाचित्र निवडा",
+      "calendar": "डिसेंबर २०२६ दिनदर्शिका"
+    }
+  }
+}

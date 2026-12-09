@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5A0E18">
+  <title></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cover-active">
+  <section id="cover" class="cover" data-i18n-aria-label="accessibility.cover">
+    <!-- Replace these subtle sprigs with the final cover background artwork. -->
+    <div class="cover-sprigs" aria-hidden="true">
+      <span>✿</span><span>✧</span><span>✿</span><span>✧</span>
+      <span>✿</span><span>✧</span><span>✿</span><span>✧</span>
+    </div>
+    <div class="cover-card">
+      <!-- Replace with the final top-left cover floral artwork. -->
+      <img class="deco-orchid-top-left" src="images/orchid-placeholder.svg" alt="" aria-hidden="true">
+      <!-- Replace with the final bottom-right cover floral artwork. -->
+      <img class="deco-orchid-bottom-right" src="images/orchid-placeholder.svg" alt="" aria-hidden="true">
+      <div class="cover-heart" aria-hidden="true">♥</div>
+      <h1 class="cover-names">
+        <span class="cover-bride" data-i18n="cover.bride"></span>
+        <span class="cover-ampersand" data-i18n="cover.ampersand"></span>
+        <span class="cover-groom" data-i18n="cover.groom"></span>
+      </h1>
+      <div class="cover-divider" aria-hidden="true"><span>♥</span></div>
+      <p class="cover-date" data-i18n="cover.date"></p>
+      <p class="cover-invites" data-i18n="cover.cordially"></p>
+      <button id="openInvitation" class="open-button" type="button" data-i18n="cover.open"></button>
+    </div>
+  </section>
+
+  <main id="invitation" class="invitation" hidden>
+    <div class="language-toggle" data-i18n-aria-label="toggle.label">
+      <button id="englishToggle" type="button" data-i18n="toggle.en" aria-pressed="true"></button>
+      <span aria-hidden="true">/</span>
+      <button id="marathiToggle" type="button" data-i18n="toggle.mr" aria-pressed="false"></button>
+    </div>
+
+    <section class="hero section-maroon" aria-labelledby="heroNames">
+      <!-- Replace with the faint top-right page leaf artwork. -->
+      <img class="deco-leaf-top-right" src="images/leaf-silhouette.svg" alt="" aria-hidden="true">
+      <!-- Replace with the faint bottom-left page leaf artwork. -->
+      <img class="deco-leaf-bottom-left" src="images/leaf-silhouette.svg" alt="" aria-hidden="true">
+      <div class="hero-frame">
+        <svg class="hero-frame-lines" viewBox="0 0 360 600" preserveAspectRatio="none" aria-hidden="true">
+          <path class="frame-line-outer" d="M180 16C265 16 340 51 340 138V453H317V470H298C272 522 230 553 180 553S88 522 62 470H43V453H20V138C20 51 95 16 180 16Z"></path>
+          <path class="frame-line-inner" d="M180 24C260 24 332 57 332 140V445H309V462H293C267 511 228 541 180 541S93 511 67 462H51V445H28V140C28 57 100 24 180 24Z"></path>
+        </svg>
+        <!-- Replace with the gold top fleur-de-lis ornament. -->
+        <img class="fleur fleur-top" src="images/fleur-de-lis.svg" alt="" aria-hidden="true">
+        <!-- Keep all hero text in this clear zone; corner art must stay outside it. -->
+        <div class="hero-text-zone">
+          <p class="overline" data-i18n="hero.label"></p>
+          <p class="sakharpuda" data-i18n="hero.subtitle"></p>
+          <h2 id="heroNames" class="hero-names">
+            <span data-i18n="hero.bride"></span>
+            <span class="ampersand" data-i18n="hero.ampersand"></span>
+            <span data-i18n="hero.groom"></span>
+          </h2>
+        </div>
+        <!-- Replace with the deep-red and rose top-left floral cluster. -->
+        <img class="deco-hero-top-left" src="images/hero-botanical.svg" alt="" aria-hidden="true">
+        <!-- Replace with the deep-red and rose bottom-right floral cluster. -->
+        <img class="deco-hero-bottom-right" src="images/hero-botanical.svg" alt="" aria-hidden="true">
+        <!-- Replace with the gold bottom fleur-de-lis ornament. -->
+        <img class="fleur fleur-bottom" src="images/fleur-de-lis.svg" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <section class="invitation-copy section-brown">
+      <p data-i18n="invitation.sentence"></p>
+    </section>
+
+    <section class="families section-brown" data-i18n-aria-label="accessibility.families">
+      <div class="family family-bride">
+        <p data-i18n="families.brideLabel"></p>
+        <h3 data-i18n="families.brideParents"></h3>
+      </div>
+      <div class="family family-groom">
+        <p data-i18n="families.groomLabel"></p>
+        <h3 data-i18n="families.groomParents"></h3>
+        <p class="grandson" data-i18n="families.grandson"></p>
+      </div>
+    </section>
+
+    <section class="ceremony section-maroon" data-i18n-aria-label="accessibility.ceremony">
+      <p class="day" data-i18n="ceremony.day"></p>
+      <div class="date-lockup">
+        <span class="date-number" data-i18n="ceremony.dateNumber"></span>
+        <span class="date-month" data-i18n="ceremony.dateMonth"></span>
+        <span class="date-marathi" data-i18n="ceremony.date"></span>
+      </div>
+      <p class="time" data-i18n="ceremony.time"></p>
+      <div class="venue-details">
+        <h3 data-i18n="ceremony.venueHeading"></h3>
+        <p data-i18n="ceremony.venue"></p>
+      </div>
+    </section>
+
+    <section class="countdown section-brown" data-i18n-aria-label="accessibility.countdown">
+      <h2 data-i18n="countdown.heading"></h2>
+      <div id="countdownGrid" class="countdown-grid">
+        <div><strong id="days">0</strong><span data-i18n="countdown.days"></span></div>
+        <div><strong id="hours">0</strong><span data-i18n="countdown.hours"></span></div>
+        <div><strong id="minutes">0</strong><span data-i18n="countdown.minutes"></span></div>
+        <div><strong id="seconds">0</strong><span data-i18n="countdown.seconds"></span></div>
+      </div>
+      <p id="todayMessage" class="today-message" hidden data-i18n="countdown.today"></p>
+    </section>
+
+    <section class="gallery section-maroon" aria-labelledby="galleryHeading">
+      <h2 id="galleryHeading" data-i18n="gallery.heading"></h2>
+      <div id="carousel" class="carousel" data-i18n-aria-label="accessibility.gallery"></div>
+      <div id="carouselDots" class="carousel-dots" data-i18n-aria-label="accessibility.choosePhoto"></div>
+    </section>
+
+    <section class="calendar-section section-brown" data-i18n-aria-label="accessibility.calendar">
+      <div class="calendar-frame">
+        <h2 data-i18n="calendar.heading"></h2>
+        <div id="calendar" class="calendar"></div>
+      </div>
+    </section>
+
+    <section class="map-section section-maroon" aria-labelledby="mapHeading">
+      <h2 id="mapHeading" data-i18n="map.heading"></h2>
+      <iframe
+        class="venue-map"
+        data-i18n-title="map.iframeTitle"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+        data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3752.664382148578!2d75.32878377522532!3d19.854148781517363!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb988677384a87%3A0x99f83815e19f72d4!2sLords%20Paradise%20Wedding%20Hall!5e0!3m2!1sen!2sin!4v1796816074931!5m2!1sen!2sin">
+      </iframe>
+      <a id="directionsLink" class="directions-link" data-i18n="map.directions" target="_blank" rel="noopener noreferrer"></a>
+    </section>
+  </main>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <button id="scrollTop" class="scroll-top" type="button" data-i18n-aria-label="scrollTop" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <button id="musicToggle" class="music-toggle" type="button" hidden>
+    <span class="music-note" aria-hidden="true">♪</span>
+    <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <audio id="backgroundMusic" src="audio/music.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
