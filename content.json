@@ -25,8 +25,7 @@
       "brideParents": ["Shri. Prasad Deshmukh", "Smt. Kalpana Deshmukh"],
       "groomLabel": "Groom's Parents",
       "groomParents": ["Shri. Virag Saraf", "Smt. Manju Saraf"],
-      "grandson": "Grandson of Shri. Suresh Baburao Saraf",
-      "parentSeparator": " & "
+      "grandson": "Grandson of Shri. Suresh Baburao Saraf"
     },
     "ceremony": {
       "day": "TUESDAY",
@@ -105,8 +104,7 @@
       "brideParents": ["श्री. प्रसाद देशमुख", "सौ. कल्पना देशमुख"],
       "groomLabel": "वराचे आई-वडील",
       "groomParents": ["श्री. विराग सराफ", "सौ. मंजू सराफ"],
-      "grandson": "श्री. सुरेश बाबूराव सराफ यांचे नातू",
-      "parentSeparator": " / "
+      "grandson": "श्री. सुरेश बाबूराव सराफ यांचे नातू"
     },
     "ceremony": {
       "day": "मंगळवार",

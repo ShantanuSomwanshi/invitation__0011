@@ -22,7 +22,7 @@ function resolveContent(obj, path) {
 
 function formatText(value, element) {
   if (Array.isArray(value)) {
-    return value.join(resolveContent(content, "families.parentSeparator"));
+    return value.join("\n");
   }
   if (typeof value !== "string") return String(value ?? "");
   const photoNumber = element.dataset.photoNumber;
